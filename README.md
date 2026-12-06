@@ -30,16 +30,16 @@ The third design is a radial sound wave, where the sound data is represented by 
 The fourth design is the same ad the second except the peak of each sound data is connected with a thin faint line that shows clearly how the data varies from the first to the last observation, and the wave will be infront of a dark background to make the colours of the wave stand out more.
 
 ### First draft design choice
-For the first draft I decided to go with the lines forming the shape of a sound wave, however right now there is no feature to change the colour based on sound type or location, and the wave does not move.
+The first draft aims for the second design and the focus of the  draft is to get the foundations down. The first draft loads the sound observation from my CSV and uses loudness to control the height of the vertical lines of the wave. It also establishes my SoundData class and object arrary.
 
 ### Second draft
-The second draft is the same as the 1st except and colours are used to show the type of location of each individual sound data, and Pressing T changes the visualisation to show type and pressing L changes the visualisation to show location. The wave does move but it does not loop left to right as expected making it look less like a wave and more like a graph.
+The second draft is the same as the 1st except colours are used to show the type or location of each individual sound data. Pressing T changes the visualisation to show type and pressing L changes the visualisation to show location. Draft 2 introduces movement to the wave and loops however it does not move as expected yet.
 
 ### Third draft
-The third draft adds a legend to associate the colour with their sound type or location depending on what has been selected. 
+The third draft adds a legend to associate the colour with their sound type or location depending on what has been selected. This draft also uses NSB colour mode to give categories different colours. Movement still has not been fixed.
 
 ### Final draft
-The final draft uses the fourth design because to me it seemed to give the best visual of a moving wave and makes the visualisation much easier to understand and read.
+The final draft introduces a 20 second animation loop, giving the wave a smooth animation and seamless transition between each loop, the colour palette has also been adjusted to make each category stand out more, making it easier to read.
 
 ## Tools
 - Processing
