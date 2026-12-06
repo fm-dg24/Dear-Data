@@ -5,15 +5,16 @@ This repository documents my progress on the Dear Data assignment for Creative C
 - Develop ideas for representing data visually.
 - Experiment with creative coding in Processing.
 - Document my progress throughout the project.
+  
 ## Progress log:
 - Created the project folder and outlined the aims of the assignment.
 - Created Dear data data collection csv.
 - Created 100 columns for each data item, and rows including sound, location, loudness(1-10), and type.
-- Collected 57 data items
+- Collected 57 data items.
 - Added the completed version of the sound data collection with all 100 data  items.
-- Began designing and planning how data can be represented
+- Began designing and planning how data can be represented.
 - Created Sound data visualisation first draft (first darft of processing sketch).
-- While creating the processing sketch, created a log of what the purpose of each part of the code is.
+- Created and tested the second and third draft, leading to the creation of the final draft.
 
 ## Design plan:
 ### Initial design
@@ -36,6 +37,9 @@ The second draft is the same as the 1st except and colours are used to show the 
 
 ### Third draft
 The third draft adds a legend to associate the colour with their sound type or location depending on what has been selected. 
+
+### Final draft
+The final draft uses the fourth design because to me it seemed to give the best visual of a moving wave and makes the visualisation much easier to understand and read.
 
 ## Tools
 - Processing
