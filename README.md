@@ -39,7 +39,7 @@ The second draft is the same as the 1st except colours are used to show the type
 The third draft adds a legend to associate the colour with their sound type or location depending on what has been selected. This draft also uses NSB colour mode to give categories different colours. Movement still has not been fixed.
 
 ### Final draft
-The final draft introduces a 20 second animation loop, giving the wave a smooth animation and seamless transition between each loop, the colour palette has also been adjusted to make each category stand out more, making it easier to read.
+The final draft is where the visualisation goes from the second design to the fourth design with a dark background added and thin lines connecting data items making it look like a flowing ribbon. It introduces a 20 second animation loop, giving the wave a smooth animation and seamless transition between each loop, the colour palette has also been adjusted to make each category stand out more, making it easier to read.
 
 ## Tools
 - Processing
